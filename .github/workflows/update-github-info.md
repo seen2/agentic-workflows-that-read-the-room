@@ -25,7 +25,6 @@ network:
   allowed:
     - github.com
     - github.blog
-    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -38,8 +37,7 @@ Read `notes/mona-notes.md` before making changes. Use the GitHub repository API 
 Use web-fetch to review:
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
-- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
-Use relevant, verifiable information from the listed sources. Treat Awesome Copilot as a community collection, verify guidance against official GitHub references where practical, and attribute it clearly. Update `site/content/github-info.md` with concise, practical guidance for developers, preserving Mona's editorial direction and including source context for information from the GitHub Blog or GitHub Changelog. Make no changes to other files.
+Use only relevant, verifiable information from these official sources. Update `site/content/github-info.md` with concise, practical guidance for developers, preserving Mona's editorial direction and including source context for information from the GitHub Blog or GitHub Changelog. Make no changes to other files.
 
-Open a pull request for Mona to review using the configured `safe-outputs` `create-pull-request` output. Use a pull request title that mentions Mona or GitHub Info, explain the source-backed content change, and do not write directly to `main`. If none of the sources supports a useful update, leave the file unchanged and call `noop` with a brief reason.
+Open a pull request for Mona to review using the configured `safe-outputs` `create-pull-request` output. Use a pull request title that mentions Mona or GitHub Info, explain the source-backed content change, and do not write directly to `main`. If neither source supports a useful update, leave the file unchanged and call `noop` with a brief reason.
